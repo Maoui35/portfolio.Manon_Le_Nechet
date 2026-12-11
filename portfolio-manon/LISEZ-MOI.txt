@@ -1,0 +1,18 @@
+PORTFOLIO DE MANON LE NÉCHET
+
+OUVRIR LE SITE
+- Double-cliquez sur index.html pour ouvrir le portfolio dans un navigateur.
+- Gardez le dossier images à côté de index.html pour que la photo s'affiche.
+
+AJOUTER LE CV
+- Copiez votre CV au format PDF dans le dossier documents.
+- Nommez-le exactement : CV-Manon-Le-Nechet.pdf
+- Le bouton « Télécharger mon CV » est déjà présent sur la page d'accueil.
+
+AVANT DE PUBLIER
+- Vérifiez les dates et intitulés de vos expériences.
+- Remplacez le lien LinkedIn actuel (qui pointe vers le fil d'actualité) par l'adresse de votre profil public.
+- Ajoutez le PDF du CV dans documents.
+
+HÉBERGEMENT
+Ce dossier est prêt à être publié sur GitHub Pages ou un hébergeur statique. Aucun compte d'hébergement n'est connecté ici, donc le site n'a pas encore d'adresse publique.
